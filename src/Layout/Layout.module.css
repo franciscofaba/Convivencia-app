@@ -1,0 +1,6 @@
+.layout {
+  display: flex;      /* Clave: pone los hijos uno al lado del otro */
+  height: 100vh;      /* Ocupa toda la altura de la pantalla */
+  width: 100%;        /* Ocupa todo el ancho */
+  overflow: hidden;   /* Evita scroll en la ventana principal */
+}

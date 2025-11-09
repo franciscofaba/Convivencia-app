@@ -1,0 +1,39 @@
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem 0;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  text-decoration: none;
+  color: #000000; /* Color base texto inactivo */
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent; /* Para el indicador de activo */
+  white-space: nowrap; /* Evita que el texto se rompa en dos líneas al cerrar */
+}
+
+
+
+/* Estado Activo (cuando estás en esa ruta) */
+.active {
+  background-color: rgba(59, 130, 246, 0.15); /* Un azul translúcido ejemplo */
+  color: #0a0b0c; /* Azul claro activo */
+  border-left-color: #080808;
+}
+
+.icon {
+  min-width: 24px; /* Asegura espacio constante para el icono */
+  display: flex;
+  justify-content: center;
+  font-size: 1.2rem;
+}
+
+.text {
+  margin-left: 1rem;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+

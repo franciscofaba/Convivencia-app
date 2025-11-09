@@ -1,0 +1,32 @@
+.sidebar {
+  height: 100%;
+  color: rgb(0, 0, 0);
+  transition: width 0.3s ease; /* Animación suave del ancho */
+  flex-shrink: 0; /* IMPORTANTE: Evita que se aplaste si falta espacio */
+  overflow-x: hidden;
+  position: relative; /* Para posicionar el botón de toggle dentro si quieres */
+}
+
+.open {
+  width: 300px;
+}
+
+.closed {
+  width: 60px;
+}
+
+.toggleBtn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: none;
+  border: none;
+  color: rgb(8, 8, 8);
+  cursor: pointer;
+}
+
+/* Opcional: ocultar contenido al cerrar */
+.closed .content {
+  opacity: 0;
+  pointer-events: none;
+}
